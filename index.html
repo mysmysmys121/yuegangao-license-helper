@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>港澳车牌资格申请助手</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <div class="car-icon">
+                    <i class="fas fa-car-side"></i>
+                </div>
+                <h1>粤港澳车牌申请资格助手</h1>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <section class="identity-section">
+                <h2>选择您的身份</h2>
+                <div class="button-container">
+                    <button class="identity-btn" data-id="1">
+                        <i class="fas fa-building"></i>
+                        内地企业申请FV/FU入港车牌
+                    </button>
+                    <button class="identity-btn" data-id="2">
+                        <i class="fas fa-globe"></i>
+                        外国/港澳公司（纳税条件）
+                    </button>
+                    <button class="identity-btn" data-id="3">
+                        <i class="fas fa-lightbulb"></i>
+                        外国/港澳公司（高新企业）
+                    </button>
+                    <button class="identity-btn" data-id="4">
+                        <i class="fas fa-user-tie"></i>
+                        资格类人士（代表/优才）
+                    </button>
+                </div>
+            </section>
+
+            <section class="result-section" id="result-section">
+                <div class="result-content" id="result-content">
+                    <p class="initial-message">请选择您的身份</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
